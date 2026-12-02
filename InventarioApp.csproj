@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- tipo de salida: Exe = aplicación ejecutable (de consola), Library = librería .dll -->
+    <OutputType>Exe</OutputType>
+    <!-- versión de .NET con la que se compila y ejecuta el proyecto -->
+    <TargetFramework>net10.0</TargetFramework>
+    <!-- agrega automáticamente los using más comunes (System, System.Linq, etc.) -->
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- el compilador avisa cuando una variable puede ser null y no se valida -->
+    <Nullable>enable</Nullable>
+
+    <!-- nombre del ejecutable generado para nuestro proyecto (InventarioApp.exe / .dll) -->
+    <AssemblyName>InventarioApp</AssemblyName>
+    <!-- namespace base para organizar nuestro código; las clases nuevas lo usan por defecto -->
+    <RootNamespace>InventarioApp</RootNamespace>
+    <!-- versión interna que usa .NET para enlazar ensamblados (formato Mayor.Menor.Build.Revisión) -->
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <!-- versión del archivo que muestra Windows en Propiedades > Detalles -->
+    <FileVersion>1.0.0.0</FileVersion>
+    <!-- versión actual del producto/paquete (la que ve el usuario o NuGet) -->
+    <Version>1.0.0</Version>
+    <!-- nombre de la empresa o autor que desarrolla el proyecto -->
+    <Company>TuEmpresa</Company>
+    <!-- nombre comercial del producto -->
+    <Product>InventarioApp</Product>
+    <!-- descripción breve de nuestro proyecto -->
+    <Description>Sistema de inventario</Description>
+    <!-- aviso de derechos de autor del proyecto -->
+    <Copyright>Copyright © 2026</Copyright>
+  </PropertyGroup>
+
+</Project>
